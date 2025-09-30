@@ -1,3 +1,9 @@
+custom_imports = dict(
+    imports=[
+        'wildscenes.mmseg_wildscenes'
+    ],
+    allow_failed_imports=False)
+
 
 dataset_type = "WildscenesDataset"
 
