@@ -11,11 +11,10 @@ from pathlib import Path
 from mmengine.config import Config, DictAction
 from mmengine.logging import print_log
 from mmengine.runner import Runner
+from mmengine.registry import RUNNERS
 
 root_dir = Path(__file__).parent.parent.parent
 sys.path.append(str(root_dir))
-
-from wildscenes.mmseg_wildscenes.registry import RUNNERS
 
 
 def parse_args():

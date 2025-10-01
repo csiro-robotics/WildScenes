@@ -5,6 +5,11 @@
 # For labels_map we follow the uniform format of MMDetection & MMSegmentation
 # i.e. we consider the unlabeled class as the last one, which is different
 # from the original implementation of some methods e.g. Cylinder3D.
+custom_imports = dict(
+    imports=[
+        'wildscenes.mmdet_wildscenes'
+    ],
+    allow_failed_imports=False)
 dataset_type = 'WildScenesDataset3d'
 
 # Please modify the path below and replace FULLPATHTOTHISREPO with where you installed this repo

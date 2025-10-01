@@ -13,14 +13,10 @@ from mmengine.config import Config, DictAction
 from mmengine.logging import print_log
 # from mmengine.registry import RUNNERS
 from mmengine.runner import Runner
-
-from mmdet3d.utils import replace_ceph_backend
+from mmdet3d.registry import RUNNERS
 
 root_dir = Path(__file__).parent.parent.parent
 sys.path.append(str(root_dir))
-
-# from wildscenes.mmseg_wildscenes.registry.registry3d import RUNNERS
-from wildscenes.mmdet_wildscenes.registry import RUNNERS3D as RUNNERS
 
 
 def parse_args():
